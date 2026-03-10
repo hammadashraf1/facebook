@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family:Helvetica, sans-serif;
+        }
+        html{
+            height: 100%;
+            width: 100%;
+        }
+        body{
+            height: 110vh;
+            background-color: #F0F2F5;
+        }
+        .logo{
+            /* border: 2px solid black; */
+            text-align: center;
+            
+        }
+        img{
+            width: 250px;
+        }
+        .main{
+            /* border: 2px solid black; */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 600;
+            text-align: center;
+            margin-top: 1PX;
+        }
+        .top{
+            
+            background-color:white;
+            border: 2px solid rgb(255, 255, 255);
+            margin-bottom: 0.5px;
+            padding:20px;
+            border-top-right-radius:10px ;
+            border-top-left-radius: 10px;
+            box-shadow: 0px 0px 3px ;
+            
+            width: 400px;
+        
+        }
+        .bottom{
+            background-color:white;
+           /* border: 2px solid black; */
+           border-bottom-left-radius: 10px;
+           border-bottom-right-radius: 10px;
+            box-shadow: 0px 0px 3px;
+            width: 400px;
+            height: 460px;
+
+                      
+           
+ 
+        }
+        input{
+            margin-top: 10px;
+            padding: 8px;
+            border-radius: 5px;
+            margin-right: 5px;
+        }
+        label{
+            
+            position: relative;
+            right: 135px;
+            bottom: 5px;
+            font-size: 12px;
+            
+        }
+        select{
+            width: 111px;
+            height: 30px;
+            margin: 1px;
+            border-radius: 3px;
+
+        }
+        span{
+            border: 1px solid black;
+            padding: 6px 20px 6px 5px;
+            border-radius: 3px;
+            margin-right: 25px;
+            position: relative;
+            left: 10px;
+            
+        }
+        #a{
+            width: 350px;
+            position: relative;
+            top: 3px;
+        }
+        #b{
+            width: 350px;
+        }
+        p{
+            font-size: 11px;
+            width: 350px;
+            margin-left: 19px;
+            text-align: justify;
+            color: rgb(92, 92, 92);
+            
+        }
+        a{
+            text-decoration: none;
+            color: #385898;
+        }
+        h4{
+            color:rgb(92, 92, 92);
+        }
+        button{
+            width: 180px;
+            padding: 8px 0px 8px 0px;
+            background-color:#1ebd23 ;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        #c{
+            color:#1877F2 ;
+        }
+        #x{
+            position: relative;
+            right: 150px;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="logo">
+       <img src="https://static.xx.fbcdn.net/rsrc.php/y1/r/4lCu2zih0ca.svg"> 
+    </div>
+    <div class="main">
+        <div class="top">
+         <h2><b>Create a new account</b></h2>
+         
+         <h4>It's quick and easy</h4>   
+        </div>
+        <div class="bottom">
+            <input type="text" placeholder="First Name">
+            <input type="text" placeholder="Surname">
+            <br><br>
+            <label for="date">Date of birth ?</label>
+            <br>
+            <select required >
+                <option selected>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+                <option>9</option>
+                <option>10</option>
+                <option>11</option>
+                <option>12</option>
+                <option>13</option>
+                <option>14</option>
+                <option>15</option>
+                <option>16</option>
+                <option>17</option>
+                <option>18</option>
+                <option>19</option>
+                <option>20</option>
+                <option>21</option>
+                <option>22</option>
+                <option>23</option>
+                <option>24</option>
+                <option>25</option>
+                <option>26</option>
+                <option>27</option>
+                <option>28</option>
+                <option>29</option>
+                <option>30</option>
+                <option>31</option>
+            </select>
+            <select required>
+                <option selected>Jan</option>
+                <option>Feb</option>
+                <option>Mar</option>
+                <option>Apr</option>
+                <option>May</option>
+                <option>Jun</option>
+                <option>Jul</option>
+                <option>Aug</option>
+                <option>Sep</option>
+                <option>Nov</option>
+                <option>Dec</option>
+            </select>
+             <select required>
+                <option selected>2001</option>
+                <option>2002</option>
+                <option>2003</option>
+                <option>2004</option>
+                <option>2005</option>
+                <option>2006</option>
+                <option>2007</option>
+                <option>2008</option>
+                <option>2009</option>
+                <option>2010</option>
+                <option>2011</option>
+                <option>2012</option>
+                <option>2013</option>
+                <option>2014</option>
+                <option>2015</option>
+                <option>2016</option>
+                <option>2017</option>
+                <option>2018</option>
+                <option>2019</option>
+                <option>2020</option>
+                <option>2021</option>
+                <option>2022</option>
+                <option>2023</option>
+                <option>2024</option>
+                <option>2025</option>
+            </select>
+            <br><br>
+            <label id="x" for="Gen">Gender?</label>
+            <br>
+           <span> Female <input type="radio" name="gen"></span>
+            <span>Male <input type="radio" name="gen"></span>
+            <span> Custom <input type="radio" name="gen"></span>
+            <br><input id="a" type="email" placeholder="Email address">
+            <br>
+            <input id="b" type="password" placeholder="New password">
+            <br><br>
+            <p>People who use our service may have uploaded your contact information to Facebook. <a href="">Learn more.</a>
+                <br><br>
+                By clicking Sign Up,you agree to our <a href="">Terms, Privacy Policy</a> and <a href="">Cookies Policy.</a>You may receive SMS notifications from us and can opt out at any time. 
+            </p>
+            <br>
+            <button><h3>Sign Up</h3></button>
+            <br><br>
+            <a id="c" href="facebook page 3.html">Already have an account?</a>
+            
+               
+        </div>
+    </div>
+    
+</body>
+</html>
